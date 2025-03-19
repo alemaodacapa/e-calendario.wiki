@@ -12,7 +12,7 @@
 <div class="container">
     <h1>e-agenda (BETA)</h1>
     <p style="text-align: center;">
-        <img src="https://social.x10.mx/imagens/calendario-illustration.png" alt="Calendário" style="max-width: 150px; max-height: 150px; width: auto; height: auto;">
+        <img src="https://social.x10.mx/imagens/calendario-illustration.png" alt="Calendário" style="max-width: 150px; max-height: 150px; width: auto; height: auto; display: block; margin-left: auto; margin-right: auto;">
     </p>
 
     <p align="center">O <strong>e-agenda</strong> é uma plataforma de agendamento online que facilita a marcação de compromissos, com uma experiência simples e prática. Após o preenchimento do formulário, as informações são enviadas diretamente para o WhatsApp do responsável.</p>
