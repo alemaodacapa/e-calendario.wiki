@@ -40,4 +40,4 @@
 
 </body>
 </html>
-<center><img src="https://social.x10.mx/imagens/calendario-illustration.png" alt="GitHub commit activity"></center>
+<img src="https://social.x10.mx/imagens/calendario-illustration.png" alt="GitHub commit activity">
