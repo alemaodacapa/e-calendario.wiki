@@ -1,56 +1,63 @@
 <p align="center"><img alt="e-painel" src="https://social.x10.mx/imagens/calendario-illustration.png"></p>
 
-<h1 align="center">e-painel (BETA)</h1>
+<h1 align="center">e-calendario (BETA)</h1>
 <p align="center">
-  <img alt="GitHub commit activity" src="https://img.shields.io/github/commit-activity/m/your-username/e-painel">
-  <img alt="Latest version" src="https://img.shields.io/github/v/release/your-username/e-painel.svg" alt="Latest version">
+  <img alt="GitHub commit activity" src="https://img.shields.io/github/commit-activity/m/alemaodacapa/e-painel">
+  <img alt="Latest version" src="https://img.shields.io/github/v/release/alemaodacapa/e-calendario.svg" alt="Latest version">
 </p>
 
 <p align="center">
-  O **e-painel** é uma plataforma de gerenciamento de atendimentos que facilita o controle de senhas em guichês, proporcionando uma experiência eficiente para operadores e usuários. 
+  O **e-calendario** é uma página onde seu cliente pode agendar um horário com data marcada com você preenchendo o formulário, e após ter preenchido tudo certinho ele clica no botão enviar e as informações vão todas para seu wuats app diretamente.. 
 </p>
 
 <p align="center">
-  <a href="https://e-painel.x10.mx/login.php">Login</a> •
-  <a href="https://e-painel.x10.mx/registro.php">Painel Operador</a> •
-  <a href="https://e-painel.x10.mx/validacao_atendimento.php">Atendimento</a> •
-  <a href="https://e-painel.x10.mx/painel.php">Painel Principal</a> •
-  <a href="https://e-painel.x10.mx/validados.php">Tela de Validados</a> •
-  <a href="https://e-painel.x10.mx/relatorio.php">Painel Relatorio</a>
+  <a href="https://social.x10.mx/agendaonline.html">Agendamento/a>
 </p>
 
 <h3 align="center">Versão: 1.0</h3>
 
-<h2 align="center">📆 Features</h2>
+<h2 align="center">📆 Calendario</h2>
 
 Aqui estão as funcionalidades já implementadas no **e-painel**:
 
-- [x] Controle de Senhas
-- [x] Painel de Atendimento
-- [x] Gerenciamento de Senhas
-- [x] Visualização de Senhas em Tempo Real
-- [x] Relatórios de Atendimentos
-- [x] Validador de Atendimento
-- [x] Acesso Funcionario/Gerente Cadastro e Login
-- [ ] Painel de Administração Avançado
+Aqui está a lista no formato de checkboxes com as informações solicitadas no seu modelo:
+
+- [x] Agendamento
+- [x] Nome
+- [x] Sobrenome
+- [x] Data de Nascimento (dd/mm/aaaa)
+- [x] Você é maior de idade? (Selecione...)
+- [x] DDD + Número de celular
+- [x] E-mail
+- [x] Rua
+- [x] Número
+- [x] Bairro
+- [x] Cidade (Selecione...)
+- [x] Estado (São Paulo)
+- [x] País (Brasil)
+- [x] Motivo do agendamento (máx. 1000 caracteres)
+- [x] Horário do Agendamento (--:--) 
+- [ ] Enviar
+
+Esse formato é ideal para representar as informações do formulário como uma checklist!
 
 <h2 align="center">🖥 Install</h2>
 
-Para instalar e rodar o **SisPanel-Consultorio**, você precisa ter um servidor PHP configurado. Siga os passos abaixo para clonar o repositório e rodar o projeto:
+Para instalar e rodar o **Calendario**, você precisa ter um servidor PHP configurado. Siga os passos abaixo para clonar o repositório e rodar o projeto:
 
 💻 Clone o repositório
-$ git clone https://github.com/your-username/e-painel.git
-$ cd e-painel
+$ git clone https://github.com/alemaodacapa/e-agenda.git
+$ cd e-agenda
 
 💻 Configuração do servidor
-- Suba o projeto em um servidor PHP, como Apache ou Nginx.
-- Configure o arquivo `conexao.php` com as credenciais do seu banco de dados.
-- Acesse o sistema através do seu navegador em: `https://e-painel.x10.mx/login.php'
-- Crie sua conta de Hospedagem na Hostinger: 'https://hostinger.com.br?REFERRALCODE=1LEONARDO36'
+- Faça upload do projeto em um servidor PHP, como Apache ou Nginx.
+- Atualize o arquivo `config.php` com os dados de conexão do seu banco de dados, se necessário.
+- Acesse o sistema através do seu navegador: `https://social.x10.mx/agendaonline.html`
 
 💻 Acesso ao sistema
-- Navegue até a página de login: `https://e-painel.x10.mx/login.php`
-- Utilize as credenciais de operador para acessar o painel.
+- Navegue até o link da agenda online: `https://social.x10.mx/agendaonline.html`
+- Preencha os dados e agende seu compromisso diretamente pela plataforma.
+
 
 
 <p align="center">
@@ -89,27 +96,15 @@ alemaodacapa@bipa.app [0d3e7f69-0797-4fa6-8d51-3407e4ce6aa6]
 
 Disponível para venda na Hotmart
 ---
-Painel de Atendimento para Consultório
-Este painel de atendimento foi desenvolvido especificamente para consultórios, permitindo o gerenciamento eficiente de senhas para pacientes. Ele oferece funcionalidades avançadas, como a geração de senhas normais e preferenciais, narração de nome e senha, som de notificação, atualização automática e relatórios detalhados de atendimento. Este sistema é uma solução completa e acessível, ideal para consultórios que buscam melhorar a organização e o fluxo de atendimento.
+Calendário de Agendamento
+O e-agenda é uma plataforma de agendamento online ideal para profissionais e empresas que desejam organizar seus compromissos e atendimentos de maneira simples. A principal funcionalidade é o preenchimento do formulário de agendamento, que envia as informações diretamente para o WhatsApp, garantindo uma comunicação rápida e eficaz.
 
-Funcionalidades
-Tipos de Senhas
-Senhas Normais: Variam entre 0000 e 9999.
-Senhas Preferenciais: Variam entre P0000 e P9999.
-Painel Administrativo
-Cadastro de Funcionários e Gerentes: Ambos podem se cadastrar e acessar o painel administrativo, onde podem gerar e validar senhas, além de visualizar clientes cadastrados.
-Validação de Senhas: O painel permite a validação das senhas para que sejam exibidas na tela de atendimento.
-Relatório de Atendimento: Funcionários e gerentes têm acesso a relatórios detalhados sobre os atendimentos realizados, facilitando o controle e a gestão.
-Funcionalidades do Painel
-Som de Notificação: Um som é reproduzido sempre que uma nova senha é gerada ou validada.
-Atualização Automática: O painel se atualiza automaticamente a cada 25 segundos, mantendo as informações sempre atualizadas.
-Narração: O painel narra o nome do paciente e a senha gerada, proporcionando uma melhor acessibilidade.
-Acompanhamento Online: Os pacientes podem acompanhar o atendimento em tempo real pelo celular, acessando o sistema online.
-Exibição de Senhas
-Senhas Validadas: O painel exibe as senhas validadas, informando quais pacientes já foram atendidos.
-Últimas Senhas Atendidas: A interface exibe as últimas senhas que foram atendidas, proporcionando uma visão clara do fluxo de atendimento.
-Requisitos para Funcionamento
-Para colocar este painel de atendimento no ar, você precisará:
+Funcionalidades:
+Calendário de Agendamento Interativo: Os usuários podem selecionar o dia e a hora de seu compromisso facilmente.
+Formulário de Preenchimento: Nome, telefone e outros dados importantes podem ser preenchidos diretamente no sistema.
+Notificação via WhatsApp: Assim que o agendamento for confirmado, a notificação será enviada para o WhatsApp do responsável, facilitando o acompanhamento.
+Interface Simples e Intuitiva: Um sistema fácil de usar tanto para clientes quanto para administradores.
+Caso precise de mais informações ou ajuda para configurar o sistema, entre em contato via WhatsApp ou pelo formulário de contato disponível no link acima.
 
 Hospedagem:
 
@@ -118,22 +113,8 @@ Banco de Dados:
 
 Link da Hostinger: 'https://hostinger.com.br?REFERRALCODE=1LEONARDO36'
 
-Configure um banco de dados para armazenar as informações dos pacientes e as senhas geradas.
-Certifique-se de preencher os dados de conexão no arquivo conexao.php, incluindo o nome de usuário, nome do banco de dados, senha, e localhost, para garantir a correta comunicação com o banco de dados.
-Como Configurar
-Hospede os Arquivos:
-
 Faça upload dos arquivos do painel para a sua conta de hospedagem.
-Configure o Banco de Dados:
-
-Crie o banco de dados e as tabelas necessárias conforme especificado no código.
-Atualize o arquivo conexao.php com os dados do banco de dados.
-Acesse o Painel:
-
-Funcionários e gerentes podem se cadastrar e, após o login, acessar as funcionalidades administrativas.
-Contato
-Caso tenha dúvidas, sugestões ou precise de suporte para configurar o painel de atendimento, entre em contato com Leonardo através do link: https://social.x10.mx.
 
 Agradecimentos
-Agradecemos por escolher este painel de atendimento para o seu consultório. Esperamos que ele atenda a todas as suas necessidades e ofereça uma solução prática e eficiente para o seu ambiente de trabalho.
- crie um pra mim mas na versão falando sobre calendario de agendamento, o link deste calendário é este: https://social.x10.mx/agendaonline.html para mais informações, trata-se de um calendário de agendamento onde a pessoa preenche com os dados dela e as informações vão para o whats app
+
+Agradecemos por escolher este calendario de atendimento para o seu negócio. Esperamos que ele atenda a todas as suas necessidades e ofereça uma solução prática e eficiente para o seu ambiente de trabalho e para o seu atendimento diferenciado. Você pode colocar o link de seu calendário no Google Maps depois que ficar pronto.
