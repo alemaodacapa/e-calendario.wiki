@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    e-agenda - Agendamento Online
+    <title>e-agenda - Agendamento Online</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
 </head>
 <body>
@@ -12,8 +12,8 @@
 <div class="container">
     <h1>e-agenda (BETA)</h1>
     <p style="text-align: center;">
-  <img src="https://social.x10.mx/imagens/calendario-illustration.png" alt="GitHub commit activity" style="max-width: 50px; max-height: 50px; width: auto; height: auto;">
-</p>
+        <img src="https://social.x10.mx/imagens/calendario-illustration.png" alt="Calendário" style="max-width: 150px; max-height: 150px; width: auto; height: auto;">
+    </p>
 
     <p align="center">O <strong>e-agenda</strong> é uma plataforma de agendamento online que facilita a marcação de compromissos, com uma experiência simples e prática. Após o preenchimento do formulário, as informações são enviadas diretamente para o WhatsApp do responsável.</p>
     
@@ -22,7 +22,7 @@
         <p><a href="https://api.whatsapp.com/send/?phone=5511948793902" alt="WhatsApp"><i class="fab fa-whatsapp"></i> Fale Conosco via WhatsApp</a></p>
     </div>
 </div>
-![Calendario](https://social.x10.mx/imagens/calendario-illustration.png)
+
 <!-- Features -->
 <div class="features">
     <h2>📆 Funcionalidades</h2>
@@ -58,4 +58,3 @@
 
 </body>
 </html>
-
