@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://social.x10.mx/agendaonline.html">Agendamento/a>
+  <a href="https://social.x10.mx/agendaonline.html">Agendamento</a>
 </p>
 
 <h3 align="center">Versão: 1.0</h3>
