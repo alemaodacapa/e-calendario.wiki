@@ -40,3 +40,6 @@
 
 </body>
 </html>
+<p style="text-align: center;">
+  <img src="https://social.x10.mx/imagens/calendario-illustration.png" alt="GitHub commit activity" style="max-width: 150px; max-height: 150px; width: auto; height: auto;">
+</p>
