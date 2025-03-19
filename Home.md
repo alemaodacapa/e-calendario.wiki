@@ -3,22 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>e-agenda - Agendamento Online</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
-</head>
-<body>
-
-<!-- Header -->
-<div class="container">
-    <h1>e-agenda (BETA)</h1>
-
-    <p align="center">O <strong>e-agenda</strong> é uma plataforma de agendamento online que facilita a marcação de compromissos, com uma experiência simples e prática. Após o preenchimento do formulário, as informações são enviadas diretamente para o WhatsApp do responsável.</p>
-    
-    <div class="contact-info">
-        <p><a href="https://social.x10.mx/agendaonline.html" class="btn-primary">Agende Agora</a></p>
-        <p><a href="https://api.whatsapp.com/send/?phone=5511948793902" alt="WhatsApp"><i class="fab fa-whatsapp"></i> Fale Conosco via WhatsApp</a></p>
-    </div>
-</div>
+    e-agenda - Agendamento Online
 
 <!-- Features -->
 <div class="features">
