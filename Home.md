@@ -20,7 +20,7 @@
         <p><a href="https://api.whatsapp.com/send/?phone=5511948793902" alt="WhatsApp"><i class="fab fa-whatsapp"></i> Fale Conosco via WhatsApp</a></p>
     </div>
 </div>
-
+![Calendario](https://social.x10.mx/imagens/calendario-illustration.png)
 <!-- Features -->
 <div class="features">
     <h2>📆 Funcionalidades</h2>
